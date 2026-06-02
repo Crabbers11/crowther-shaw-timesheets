@@ -1,0 +1,12 @@
+{
+  "name": "Crowther & Shaw Timesheets",
+  "short_name": "Timesheets",
+  "description": "Log site start/finish times by job, see overtime, submit for sign-off.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#0b2545",
+  "icons": [
+    { "src": "assets/logo.png", "sizes": "1200x571", "type": "image/png", "purpose": "any" }
+  ]
+}

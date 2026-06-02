@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b2545" />
+  <title>Crowther &amp; Shaw · Timesheets</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="assets/logo-placeholder.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <img id="brandLogo" class="brand-logo" alt="Crowther & Shaw" />
+    <div class="brand-text">
+      <span class="brand-sub">Timesheets</span>
+    </div>
+    <button id="logoutBtn" class="link-btn" hidden>Log out</button>
+  </header>
+
+  <main id="app" class="app"></main>
+
+  <!-- Supabase client is loaded on demand by js/store.js, only when
+       config.supabase is filled in (see Store.ready). -->
+  <script src="js/config.js"></script>
+  <script src="js/calc.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
